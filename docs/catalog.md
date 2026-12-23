@@ -41,7 +41,7 @@ Tags and package versions alone never create release entries.
 
 In Settings → Pages → Build and deployment, select **GitHub Actions** instead of deployment from
 the master branch. Publish the workflow and sources on `master`. The workflow runs on pushes,
-manually and at 00:17, 06:17, 12:17 and 18:17 UTC. It reads public repository data through the
+manually and daily at 00:17 UTC. It reads public repository data through the
 temporary GitHub token. A failed build never replaces the live site.
 
 Only the entry point, assets, generated data and the existing `lbc/` page are deployed.
