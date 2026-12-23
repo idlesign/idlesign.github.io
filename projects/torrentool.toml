@@ -1,0 +1,24 @@
+repositories = ["idlesign/torrentool"]
+categories = ["data"]
+types = ["cli", "lib"]
+icon = "file-box"
+keywords = ["bencode", "bittorrent", "cli", "parser", "python", "torrent", "torrent-file"]
+
+[links]
+pypi = "https://pypi.org/project/torrentool/"
+
+[ru]
+summary = "Изучайте и редактируйте файлы .torrent, получайте magnet-ссылки и создавайте новые раздачи."
+description = "Что входит в раздачу и сколько места она займёт? В терминале можно посмотреть сведения о файле .torrent, а из Python — получить magnet-ссылку, изменить комментарий или список трекеров и сохранить правки.\n\nМожно и создать торрент для одного файла или целой папки. Для чтения и записи данных в формате bencode есть отдельные функции."
+
+[en]
+summary = "Inspect and edit .torrent files, get magnet links and create new torrents."
+description = "What’s in a torrent and how much space will it take? Inspect a .torrent file in the terminal. From Python, get its magnet link, edit the comment or tracker list and save your changes.\n\nYou can also create a torrent for a single file or a whole directory. Separate utilities handle bencode encoding and decoding."
+
+[es]
+summary = "Consulta y modifica archivos .torrent, obtén enlaces magnet y crea nuevos torrents."
+description = "¿Qué contiene un torrent y cuánto espacio ocupará? Consulta los datos de un archivo .torrent en la terminal. Desde Python puedes obtener el enlace magnet, cambiar el comentario o la lista de rastreadores y guardar los cambios.\n\nTambién puedes crear un torrent para un archivo o una carpeta entera. Hay funciones específicas para codificar y descodificar datos en formato bencode."
+
+[zh-Hans]
+summary = "查看和编辑 .torrent 文件，获取磁力链接，制作新种子。"
+description = "种子里有哪些文件？一共需要多少空间？在终端里就能查看 .torrent 文件的详情。用 Python 还可以获取磁力链接、修改备注或 Tracker 列表并保存。\n\n既能为单个文件制作种子，也能为整个目录制作种子。另有专门的函数处理 bencode 编码和解码。"

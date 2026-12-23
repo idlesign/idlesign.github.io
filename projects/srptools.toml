@@ -1,0 +1,25 @@
+repositories = ["idlesign/srptools"]
+categories = ["dev"]
+types = ["lib", "cli"]
+icon = "shield-check"
+keywords = ["authentication", "cryptography", "password-authentication", "python", "rfc-2945", "rfc-5054", "security", "srp", "srp-6a"]
+
+[links]
+docs = "https://srptools.readthedocs.io/"
+pypi = "https://pypi.org/project/srptools/"
+
+[ru]
+summary = "Добавляйте в приложения на Python аутентификацию по протоколу Secure Remote Password (SRP)."
+description = "Библиотека объединяет средства для клиентской и серверной сторон протокола SRP. В комплект входит и утилита командной строки для работы с протоколом из терминала."
+
+[en]
+summary = "Add Secure Remote Password (SRP) authentication to Python applications."
+description = "The library brings together the client and server parts of SRP for Python programs. A companion command-line tool also makes the protocol available from a terminal."
+
+[es]
+summary = "Integra la autenticación Secure Remote Password (SRP) en aplicaciones de Python."
+description = "La biblioteca reúne las partes de cliente y servidor del protocolo SRP para Python. Incluye además una utilidad para trabajar con el protocolo desde la terminal."
+
+[zh-Hans]
+summary = "为 Python 应用集成安全远程密码（SRP）身份验证。"
+description = "这个 Python 库提供 SRP 协议的客户端和服务器端组件，另附一个可以在终端使用的命令行工具。"

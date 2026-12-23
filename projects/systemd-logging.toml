@@ -1,0 +1,24 @@
+repositories = ["idlesign/systemd-logging"]
+categories = ["ops"]
+types = ["lib"]
+icon = "scroll-text"
+keywords = ["journald", "logging", "python", "python-logging", "python3", "systemd", "systemd-journal"]
+
+[links]
+pypi = "https://pypi.org/project/systemd-logging/"
+
+[ru]
+summary = "Пишите логи Python в журнал systemd без сборки расширений."
+description = "Через стандартный модуль logging сообщения программы попадают в журнал рядом с событиями системных служб. Библиотека обращается к установленной в системе libsystemd.so."
+
+[en]
+summary = "Send Python logs directly to the systemd journal without compiling an extension."
+description = "Configure Python’s logging module to send messages to the same journal as your system services. The package calls the system’s existing libsystemd.so, so no extension needs compiling."
+
+[es]
+summary = "Envía registros de Python al diario de systemd sin compilar extensiones."
+description = "Configura el módulo logging para que los mensajes aparezcan en el mismo diario que los servicios del sistema. El paquete utiliza la biblioteca libsystemd.so ya instalada."
+
+[zh-Hans]
+summary = "无需编译扩展，即可把 Python 日志写入 systemd 日志系统。"
+description = "配置 Python 标准库的 logging 模块，让应用日志与系统服务事件出现在同一份日志中。它直接调用系统已有的 libsystemd.so，无需编译扩展。"

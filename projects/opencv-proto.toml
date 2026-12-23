@@ -1,0 +1,24 @@
+repositories = ["idlesign/opencv-proto"]
+categories = ["dev"]
+types = ["lib"]
+icon = "scan-eye"
+keywords = ["computer-vision", "image-processing", "opencv", "opencv-python", "prototyping", "python", "python3"]
+
+[links]
+pypi = "https://pypi.org/project/opencv-proto/"
+
+[ru]
+summary = "Собирайте прототипы на OpenCV из простых готовых примитивов: окон, ползунков и холстов."
+description = "Окно, камера и ползунок — уже прототип на OpenCV. Меняйте степень размытия и сразу наблюдайте за результатом в кадре.\n\nУдачные настройки можно сохранить и восстановить при следующем запуске, а для съёмки отдельных кадров — назначить горячую клавишу."
+
+[en]
+summary = "Build OpenCV prototypes from simple, ready-made primitives like windows, sliders and canvases."
+description = "A window, a camera and a slider are enough for an OpenCV prototype. Adjust the blur and watch the effect on the live video.\n\nSave the settings you like, restore them next time and bind a key to take snapshots."
+
+[es]
+summary = "Crea prototipos en OpenCV con elementos básicos listos para usar: ventanas, controles deslizantes y lienzos."
+description = "Una ventana, una cámara y un control deslizante bastan para un prototipo en OpenCV. Ajusta el desenfoque y observa el resultado en directo.\n\nPuedes guardar los ajustes, recuperarlos en la siguiente sesión y asignar una tecla para capturar imágenes."
+
+[zh-Hans]
+summary = "用现成的窗口、滑块和画布等简单组件快速搭建 OpenCV 原型。"
+description = "一个窗口、一个摄像头和一个滑块，就能搭出 OpenCV 原型。拖动滑块调节模糊程度，实时查看画面变化。\n\n可以保存合适的参数，下次启动时恢复，还能指定快捷键抓拍画面。"

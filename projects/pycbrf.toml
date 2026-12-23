@@ -1,0 +1,24 @@
+repositories = ["idlesign/pycbrf"]
+categories = ["data"]
+types = ["lib"]
+icon = "landmark"
+keywords = ["api-client", "bank", "cbrf", "central-bank", "currency", "exchange-rates", "python", "python2", "python3", "russia"]
+
+[links]
+pypi = "https://pypi.org/project/pycbrf/"
+
+[ru]
+summary = "Проверяйте курсы валют на выбранную дату по данным Банка России."
+description = "Сколько в рублях стоила покупка в день оплаты? Из программы на Python можно запросить курс валюты именно на этот день.\n\nПомимо курсов валют, библиотека позволяет получить реквизиты банков."
+
+[en]
+summary = "Look up the Bank of Russia’s exchange rate for a date of your choice."
+description = "To convert an old purchase to roubles, you need the rate that applied on the day you made it. Request it directly from Python.\n\nYou can also use this library to look up bank details."
+
+[es]
+summary = "Consulta el tipo de cambio del Banco de Rusia en la fecha que elijas."
+description = "Para calcular en rublos el precio de una compra pasada, necesitas el cambio de aquel día. Consúltalo desde Python.\n\nLa biblioteca también permite obtener datos de entidades bancarias."
+
+[zh-Hans]
+summary = "查询俄罗斯央行在指定日期公布的汇率。"
+description = "要把以前的消费折算成卢布，需要用到购买当天的汇率。通过 Python 就可以查询。\n\n这个库还能查找银行的详细信息。"

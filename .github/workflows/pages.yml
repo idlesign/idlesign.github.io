@@ -1,0 +1,58 @@
+name: Publish idle projects
+
+on:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: idle-projects-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test catalogue
+        run: |
+          python3 -m venv "$RUNNER_TEMP/test"
+          "$RUNNER_TEMP/test/bin/pip" install pytest==9.2.0
+          "$RUNNER_TEMP/test/bin/python" -m pytest -q
+          node --check assets/site.js
+          node --check assets/locale.js
+      - name: Collect public releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m scripts.build
+      - name: Prepare public files
+        run: |
+          node --check catalog.js
+          mkdir public
+          cp -R index.html catalog.js releases.json assets lbc public/
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-sitemetrics"]
+categories = ["web"]
+types = ["lib"]
+icon = "chart-no-axes-combined"
+keywords = ["analytics", "counters", "django", "django-app", "google-analytics", "metrics", "openstat", "python", "yandex-metrika"]
+
+[links]
+docs = "https://django-sitemetrics.readthedocs.io/"
+pypi = "https://pypi.org/project/django-sitemetrics/"
+
+[ru]
+summary = "Подключайте Яндекс Метрику или Google Analytics одной строкой в шаблоне Django."
+description = "После настройки приложения достаточно одного шаблонного тега для вывода счётчика. В базовом шаблоне он охватит сразу все страницы, которые наследуют этот шаблон."
+
+[en]
+summary = "Add Yandex Metrica or Google Analytics with a single line in a Django template."
+description = "Once the app is configured, one template tag inserts the tracking code. Put it in a base template to cover every page that inherits from it."
+
+[es]
+summary = "Añade Yandex Metrica o Google Analytics con una sola línea en una plantilla de Django."
+description = "Una vez configurada la aplicación, basta con una etiqueta para insertar el código de seguimiento. Si la colocas en la plantilla base, se aplicará a todas las páginas que hereden de ella."
+
+[zh-Hans]
+summary = "在 Django 模板里只写一行，就能接入 Yandex Metrica 或 Google Analytics。"
+description = "配置好应用后，一个模板标签就能插入统计代码。把它放进基础模板，所有继承该模板的页面都会生效。"

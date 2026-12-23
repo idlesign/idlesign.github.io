@@ -1,0 +1,24 @@
+repositories = ["sanecmp/sanea", "sanecmp/sanex", "sanecmp/sanelib", "sanecmp/saneinteg"]
+categories = ["personal"]
+types = ["webapp"]
+icon = "timer"
+keywords = ["linux", "parental-control", "screen-time"]
+
+[links]
+site = "https://sanecmp.github.io/"
+
+[ru]
+summary = "Планируйте занятия ребёнка за компьютером и отводите время для игр."
+description = "В родительской панели sanea можно для каждого ребёнка составить расписание: в какие часы и как долго он может пользоваться программами. Панель открывается в браузере.\n\nЗа соблюдением расписания на детском компьютере следит sanex. Ему не нужна постоянная связь с родительской панелью."
+
+[en]
+summary = "Plan computer time at home and set aside time for games."
+description = "sanea is the parent dashboard of sanecmp. Open the parent dashboard in a browser, choose a child’s account and decide when and for how long they can use applications.\n\nThe companion service sanex applies the rules on the child’s computer, even when the dashboard is offline."
+
+[es]
+summary = "Organiza los horarios del ordenador en casa y reserva tiempo para jugar."
+description = "sanea es el panel familiar de sanecmp. Abre el panel familiar en el navegador, elige la cuenta del menor y decide cuándo y durante cuánto tiempo puede usar los programas.\n\nEl servicio sanex aplica las reglas en su ordenador incluso cuando el panel está desconectado."
+
+[zh-Hans]
+summary = "为家里的电脑安排使用时间，也给游戏留出时间。"
+description = "sanea 是 sanecmp 的家长面板。 在浏览器里打开家长面板，选择孩子的账户，设定各个程序何时可以使用、能用多久。\n\n孩子电脑上的 sanex 服务负责执行这些规则。即使家长面板离线，已保存的规则仍然有效。"

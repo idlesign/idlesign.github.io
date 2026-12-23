@@ -1,0 +1,25 @@
+repositories = ["idlesign/webscaff"]
+categories = ["ops", "web"]
+types = ["cli", "lib"]
+icon = "hard-drive"
+keywords = ["automation", "certbot", "debian", "deployment", "django", "fabric", "nginx", "postgresql", "provisioning", "scaffolding", "systemd", "uwsgi"]
+
+[links]
+docs = "https://webscaff.readthedocs.io"
+pypi = "https://pypi.org/project/webscaff/"
+
+[ru]
+summary = "Готовьте окружение для веб-приложения на VPS и обновляйте сайт из Git."
+description = "Готовьте на VPS окружение для веб-приложения на Python. На сервере с системой на базе Debian webscaff помогает настроить PostgreSQL и uWSGI, организовать запуск приложения через systemd и подключить HTTPS с помощью Certbot.\n\nКогда сайт уже работает, тем же инструментом можно устанавливать обновления из Git и делать резервные копии."
+
+[en]
+summary = "Set up a web app on a VPS and deploy updates from Git."
+description = "Prepare a VPS to run a Python web app. On a Debian-based system, webscaff helps you set up PostgreSQL and uWSGI, run the app under systemd and enable HTTPS with Certbot.\n\nOnce the site is live, use the same tool to deploy updates from Git and make backups."
+
+[es]
+summary = "Prepara un VPS para tu aplicación web y despliega actualizaciones desde Git."
+description = "Prepara un VPS para alojar una aplicación web en Python. En un sistema basado en Debian, webscaff ayuda a configurar PostgreSQL y uWSGI, ejecutar la aplicación con systemd y activar HTTPS mediante Certbot.\n\nUna vez en marcha el sitio, puedes usar la misma herramienta para desplegar actualizaciones desde Git y crear copias de seguridad."
+
+[zh-Hans]
+summary = "在 VPS 上搭建网站运行环境，并从 Git 部署更新。"
+description = "在 VPS 上为 Python 网站准备运行环境。对于基于 Debian 的系统，webscaff 可以帮你配置 PostgreSQL 和 uWSGI，通过 systemd 启动应用，并用 Certbot 启用 HTTPS。\n\n网站上线后，还能用同一工具从 Git 部署更新并创建备份。"

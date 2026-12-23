@@ -1,0 +1,25 @@
+repositories = ["idlesign/uwsgiconf"]
+categories = ["ops"]
+types = ["lib", "cli"]
+icon = "server-cog"
+keywords = ["configuration-management", "configurator", "deployment", "devops", "django", "python", "server-configuration", "uwsgi", "wsgi"]
+
+[links]
+docs = "https://uwsgiconf.readthedocs.io/"
+pypi = "https://pypi.org/project/uwsgiconf/"
+
+[ru]
+summary = "Формируйте конфигурацию uWSGI на лету в Python и управляйте сервером прямо из Django."
+description = "Чтобы запустить приложение на uWSGI, не обязательно разбираться в сотнях параметров. Готовые наборы настроек покрывают типовые случаи, а для тонкой настройки есть удобный интерфейс на Python. Параметры сгруппированы по подсистемам, и редактор кода подсказывает, что доступно в каждой из них.\n\nКонфигурацию можно собирать на лету. В Django команды manage.py позволяют запускать и перезагружать uWSGI, а в админке видна статистика сервера."
+
+[en]
+summary = "Build uWSGI configurations dynamically in Python and manage the server from Django."
+description = "You don’t need to learn hundreds of options to run an app on uWSGI. Presets cover common setups, and a Python API groups options by subsystem so your editor can suggest the right methods as you type.\n\nBuild configurations at runtime. In Django, start and reload uWSGI with manage.py commands and check server statistics in the admin."
+
+[es]
+summary = "Genera configuraciones dinámicas de uWSGI en Python y gestiona el servidor desde Django."
+description = "No hace falta conocer cientos de opciones para poner en marcha una aplicación con uWSGI. Las configuraciones predefinidas cubren los casos habituales. La interfaz de Python agrupa las opciones por subsistema para que el editor pueda sugerirte los métodos adecuados.\n\nPuedes generar la configuración al vuelo. En Django, los comandos de manage.py permiten iniciar y recargar uWSGI, y el panel de administración muestra las estadísticas del servidor."
+
+[zh-Hans]
+summary = "用 Python 动态生成 uWSGI 配置，直接在 Django 中管理服务器。"
+description = "用 uWSGI 运行应用，不必先弄懂几百个参数。常见场景有现成的预设；需要微调时，Python 接口按子系统组织各项设置，编辑器会提示可用的方法。\n\n配置可以在运行时动态生成。在 Django 中，可以用 manage.py 命令启动或重新加载 uWSGI，在管理后台查看服务器统计信息。"

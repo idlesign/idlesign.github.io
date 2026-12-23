@@ -1,0 +1,21 @@
+repositories = ["idlesign/iamreader-rs"]
+categories = ["media"]
+types = ["app"]
+icon = "mic"
+keywords = ["audiobook", "audiobook-creation", "audiobook-production", "epub", "rust", "text-to-speech", "tts"]
+
+[ru]
+summary = "Студия звукозаписи аудиокниг для одного человека."
+description = "Читайте книгу по отрывкам и слушайте, как соседние фразы звучат вместе. Если оговорились, достаточно перечитать одну фразу. Вставлять и заменять отрывки можно в любом месте записи.\n\nЗдесь же можно разметить главы, составить оглавление и собрать книгу в WAV или MP3 с обложкой."
+
+[en]
+summary = "A one-person recording studio for audiobook narrators."
+description = "Read a passage at a time and listen to how the takes flow together. If you stumble, just reread that line. Insert or replace a recording anywhere in the book.\n\nMark chapters, build a table of contents and export the book as WAV or MP3 with cover art."
+
+[es]
+summary = "Un estudio de grabación de audiolibros para trabajar en solitario."
+description = "Lee por fragmentos y escucha cómo enlazan las tomas. Si tropiezas con una frase, basta con repetirla. Puedes insertar o sustituir grabaciones en cualquier parte del libro.\n\nMarca capítulos, prepara el índice y exporta el audiolibro en WAV o MP3 con su portada."
+
+[zh-Hans]
+summary = "一个人就能完成有声书制作的录音室。"
+description = "分段朗读，回听前后两段衔接得是否自然。念错了，只需重读那一句。录音中的任何位置都能插入或替换片段。\n\n还可以标记章节、编排目录、添加封面，最后将整本书导出为 WAV 或 MP3。"

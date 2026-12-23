@@ -1,0 +1,25 @@
+repositories = ["idlesign/pytest-djangoapp"]
+categories = ["test", "web"]
+types = ["plugin"]
+icon = "test-tubes"
+keywords = ["django", "django-admin", "django-testing", "fixtures", "pytest", "pytest-fixtures", "pytest-plugin", "python", "python3", "testing", "testing-tools"]
+
+[links]
+docs = "https://pytest-djangoapp.readthedocs.io/"
+pypi = "https://pypi.org/project/pytest-djangoapp/"
+
+[ru]
+summary = "Тестируйте проекты и подключаемые приложения в pytest на разных версиях Django."
+description = "Как поведёт себя сайт после обновления Django? Один и тот же набор тестов можно запускать на разных версиях фреймворка. Для проверки подойдёт и отдельное приложение, и целый проект со своими настройками.\n\nНа время теста можно менять настройки, а шаблонные теги — проверять отдельно от страницы."
+
+[en]
+summary = "Test full projects and reusable apps with pytest across a wide range of Django versions."
+description = "How will your site behave after a Django upgrade? Run the same tests across different versions. Test a single reusable app in isolation or a whole project with its own settings and installed apps.\n\nOverride settings for a single test or check a template tag without rendering a full page."
+
+[es]
+summary = "Prueba proyectos completos y aplicaciones reutilizables con pytest en numerosas versiones de Django."
+description = "¿Cómo se comportará tu sitio al actualizar Django? Ejecuta las mismas pruebas con distintas versiones. Puedes probar una aplicación por separado o un proyecto entero con su propia configuración y sus aplicaciones.\n\nCambia los ajustes para una sola prueba o comprueba una etiqueta de plantilla sin generar la página entera."
+
+[zh-Hans]
+summary = "用 pytest 在多个 Django 版本上测试完整项目和可复用的应用。"
+description = "升级 Django 后，网站还能正常运行吗？在不同版本上运行同一套测试就能验证。既能单独测试一个应用，也能按项目自身的配置和应用列表测试整个项目。\n\n可以只为某个测试临时更改设置，也可以单独测试模板标签，无需渲染整个页面。"

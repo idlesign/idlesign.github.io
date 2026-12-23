@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-siteprefs"]
+categories = ["web"]
+types = ["lib"]
+icon = "sliders-horizontal"
+keywords = ["admin", "django", "django-app", "dynamic-settings", "preferences", "python", "settings"]
+
+[links]
+docs = "https://django-siteprefs.readthedocs.io/"
+pypi = "https://pypi.org/project/django-siteprefs/"
+
+[ru]
+summary = "Превращайте статические настройки Django в динамические и меняйте их через админку."
+description = "Статические настройки приложения становятся динамическими: их можно менять прямо в админке Django, не редактируя settings.py.\n\nВы сами выбираете, какие параметры открыть для редактирования. Например, редактор сайта сможет менять число новостей на главной, не обращаясь к разработчику."
+
+[en]
+summary = "Turn static Django settings into dynamic options you can edit in the admin."
+description = "Turn static application settings into live options that can be edited in Django admin without touching settings.py.\n\nYou choose which settings to expose. For example, an editor can change how many stories appear on the homepage without asking a developer."
+
+[es]
+summary = "Convierte los ajustes estáticos de Django en opciones dinámicas que puedes cambiar desde el panel de administración."
+description = "Convierte los ajustes estáticos de la aplicación en opciones dinámicas que se pueden modificar desde el panel de Django sin tocar settings.py.\n\nTú eliges qué parámetros se pueden editar. Así, la redacción puede cambiar cuántas noticias aparecen en portada sin recurrir al equipo de desarrollo."
+
+[zh-Hans]
+summary = "将 Django 的静态配置变成可在管理后台动态调整的选项。"
+description = "把应用的静态设置变成可在 Django 管理后台动态调整的选项，不必改动 settings.py。\n\n你可以自行决定开放哪些设置。比如，网站编辑可以自己调整首页显示的新闻条数，不必请开发人员帮忙。"

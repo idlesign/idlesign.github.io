@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-sitemessage"]
+categories = ["web"]
+types = ["lib"]
+icon = "send"
+keywords = ["django", "django-app", "email", "messaging", "messengers", "notifications", "python", "smtp", "telegram", "twitter", "vkontakte", "xmpp"]
+
+[links]
+docs = "https://django-sitemessage.readthedocs.io/"
+pypi = "https://pypi.org/project/django-sitemessage/"
+
+[ru]
+summary = "Отправляйте уведомления из Django по почте и в мессенджеры через единый интерфейс."
+description = "Одному читателю удобнее получать новости по почте, другому — в Telegram. В Django вы описываете само сообщение отдельно от способа доставки.\n\nЕсли нужного сервиса ещё нет среди готовых интеграций, для него можно написать и зарегистрировать свой модуль доставки. Менять код, который готовит уведомления, не придётся."
+
+[en]
+summary = "Send Django notifications through email and messengers using a single delivery framework."
+description = "One reader prefers email, another prefers Telegram. In Django, you define the message separately from the way it reaches each reader.\n\nIf a service isn’t available out of the box, write and register your own messenger for it. The code that prepares notifications stays the same."
+
+[es]
+summary = "Envía notificaciones de Django por correo y mensajería desde una misma interfaz."
+description = "Hay lectores que prefieren el correo y otros que eligen Telegram. En Django, el contenido del mensaje se define por separado del canal de entrega.\n\nSi el servicio que necesitas no está incluido, puedes crear y registrar tu propio módulo de envío sin cambiar el código que prepara las notificaciones."
+
+[zh-Hans]
+summary = "通过统一接口从 Django 向邮箱和即时通讯应用发送通知。"
+description = "有的读者喜欢收邮件，有的更常用 Telegram。在 Django 中，消息内容和发送方式可以分开定义。\n\n如果还没有所需服务的集成，可以为它编写并注册自己的发送模块，不用改动生成通知的代码。"

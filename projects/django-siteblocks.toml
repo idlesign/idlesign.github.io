@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-siteblocks"]
+categories = ["web"]
+types = ["lib"]
+icon = "blocks"
+keywords = ["blocks", "cms", "django", "django-app", "python", "templates", "widgets"]
+
+[links]
+docs = "https://django-siteblocks.readthedocs.io/"
+pypi = "https://pypi.org/project/django-siteblocks/"
+
+[ru]
+summary = "Собирайте страницы из статических и динамических блоков в шаблонах Django."
+description = "Одно объявление может понадобиться и над лентой новостей, и на странице отдельной статьи. Оформляйте такие фрагменты как самостоятельные блоки и вставляйте их в нужные шаблоны."
+
+[en]
+summary = "Build Django pages from reusable blocks of static and dynamic content."
+description = "An announcement might belong above the news feed and on individual articles. Give it a block of its own and include it in each template that needs it."
+
+[es]
+summary = "Crea páginas en Django con bloques reutilizables de contenido estático y dinámico."
+description = "Un aviso puede aparecer tanto encima de las noticias como en cada artículo. Dale su propio bloque e inclúyelo en las plantillas donde haga falta."
+
+[zh-Hans]
+summary = "在 Django 模板中组合静态和动态内容块，搭建页面。"
+description = "同一则公告可能既要出现在新闻列表上方，又要出现在文章页里。把它做成独立的内容块，就能在各个模板中重复使用。"

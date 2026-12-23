@@ -1,0 +1,24 @@
+repositories = ["idlesign/deflacue"]
+categories = ["media"]
+types = ["cli", "lib"]
+icon = "disc-3"
+keywords = ["audio", "cue", "cue-splitter", "cuesheet", "flac", "lossless", "python", "sox", "splitter", "wrapper"]
+
+[links]
+pypi = "https://pypi.org/project/deflacue/"
+
+[ru]
+summary = "Превращайте образы аудиодисков в фонотеку с дорожками в формате FLAC, разложенными по альбомам."
+description = "Из папки с образами дисков получается аккуратная фонотека. По разметке CUE утилита разделяет записи на дорожки, преобразует звук в FLAC и переносит в файлы сведения о композициях.\n\nВсё раскладывается по исполнителям и альбомам с указанием года. У каждой дорожки — свой номер и название. За один запуск можно обработать всю коллекцию, включая вложенные папки."
+
+[en]
+summary = "Turn CD images into a library of FLAC tracks organized by artist and album."
+description = "Turn a folder of CD images into an organized music library. deflacue follows the CUE sheets to split each recording into tracks, convert the audio to FLAC and copy the track metadata.\n\nAlbums are filed by artist, year and title. Each track gets its number and name. Process an entire collection, including subfolders, in one go."
+
+[es]
+summary = "Convierte imágenes de CD en una colección de pistas FLAC ordenadas por artista y álbum."
+description = "Convierte una carpeta de imágenes de CD en una colección de música ordenada. A partir de las hojas CUE, deflacue separa las pistas, convierte el audio a FLAC y copia los datos de cada canción.\n\nLos álbumes se agrupan por artista, año y título. Cada pista lleva su número y su nombre. Puedes procesar toda la colección, incluidas las subcarpetas, de una sola vez."
+
+[zh-Hans]
+summary = "将 CD 镜像转换为 FLAC 音轨，按艺人和专辑整理成音乐库。"
+description = "把一整目录的 CD 镜像整理成井井有条的音乐库。deflacue 根据 CUE 文件划分音轨，将音频转换为 FLAC，并写入每首曲目的信息。\n\n专辑按艺人、年份和标题归档，每首曲目都带有编号和名称。一次就能处理整个收藏，包括所有子目录。"

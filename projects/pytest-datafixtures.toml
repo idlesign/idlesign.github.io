@@ -1,0 +1,24 @@
+repositories = ["idlesign/pytest-datafixtures"]
+categories = ["test"]
+types = ["plugin"]
+icon = "files"
+keywords = ["datafixture", "fixtures", "pytest", "pytest-fixtures", "pytest-plugin", "python", "python3", "test-data", "testing"]
+
+[links]
+pypi = "https://pypi.org/project/pytest-datafixtures/"
+
+[ru]
+summary = "Упорядочивайте тестовые данные по каталогам и читайте файлы прямо из фикстур pytest."
+description = "У каждой группы тестов может быть свой каталог datafixtures с примерами и ожидаемыми результатами. Фикстура datafix строит путь по имени теста, а datafix_read и datafix_readbin читают текстовые и двоичные файлы по имени."
+
+[en]
+summary = "Organize test data by directory and read files directly from pytest fixtures."
+description = "Each group of tests can have its own datafixtures directory for samples and expected results. The datafix fixture builds a path from the test name. Use datafix_read or datafix_readbin to read text or binary files by name."
+
+[es]
+summary = "Organiza los datos de prueba en carpetas y lee los archivos desde las propias fixtures de pytest."
+description = "Cada grupo de pruebas puede tener su carpeta datafixtures con ejemplos y resultados esperados. La fixture datafix forma la ruta a partir del nombre de la prueba. Con datafix_read y datafix_readbin puedes leer archivos de texto y binarios por nombre."
+
+[zh-Hans]
+summary = "按目录整理测试数据，直接通过 pytest 夹具读取文件。"
+description = "每组测试都可以有自己的 datafixtures 目录，用来存放样例和预期结果。datafix 根据测试名称生成路径，datafix_read 和 datafix_readbin 则可以按文件名读取文本和二进制内容。"

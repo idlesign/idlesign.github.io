@@ -1,0 +1,24 @@
+repositories = ["idleboxed/idleboxed", "idleboxed/igui", "idleboxed/iman", "idleboxed/imanlib", "idleboxed/icat", "idleboxed/iroll", "idleboxed/itrampoline"]
+categories = ["personal"]
+types = ["app"]
+icon = "gamepad-2"
+keywords = ["linux", "retro", "games", "retroarch"]
+
+[links]
+site = "https://idleboxed.github.io/"
+
+[ru]
+summary = "Собирайте любимые ретроигры в одном меню и выбирайте, во что сыграть сегодня."
+description = "Доставайте из коллекции игры, а не инструкции к эмуляторам. В комплект входят инструменты, которые помогут подготовить программы, составить каталог игр и запустить выбранную игру из общего меню.\n\nКомплект можно собрать для компьютера или совместимой игровой приставки."
+
+[en]
+summary = "Bring your retro games together in one menu and pick tonight’s adventure."
+description = "Spend your evening with a favourite game rather than an emulator manual. The tools in this kit help prepare the software, catalogue your collection and launch games from one menu.\n\nBuild a set for your computer or a supported game stick."
+
+[es]
+summary = "Reúne tus juegos retro en un solo menú y elige la aventura de esta noche."
+description = "Dedica la tarde a jugar en vez de leer manuales de emuladores. Estas herramientas preparan los programas, organizan tu colección y te permiten iniciar cada juego desde un mismo menú.\n\nPuedes preparar el conjunto para un ordenador o una consola compatible."
+
+[zh-Hans]
+summary = "把怀旧游戏收进同一个菜单，挑一款今晚想玩的。"
+description = "把时间用来重温喜欢的游戏，而不是翻找模拟器说明书。这套工具帮你准备软件、整理游戏目录，再从同一个菜单启动游戏。\n\n你可以为电脑或支持的游戏棒准备整套程序。"

@@ -1,0 +1,24 @@
+repositories = ["idlesign/vininfo"]
+categories = ["data", "personal"]
+types = ["cli", "lib"]
+icon = "car"
+keywords = ["automotive", "car", "cli", "decoder", "python", "python3", "vehicle-identification-number", "vin", "vin-decoder"]
+
+[links]
+pypi = "https://pypi.org/project/vininfo/"
+
+[ru]
+summary = "Узнавайте, что скрывается за семнадцатью знаками VIN вашего автомобиля."
+description = "В терминале или в программе на Python vininfo разбирает номер и помогает проверить контрольную сумму.\n\nДля ряда марок, в том числе Toyota и Mercedes-Benz, доступны дополнительные сведения. Их состав зависит от производителя."
+
+[en]
+summary = "Discover what the seventeen characters of a vehicle identification number can tell you."
+description = "Enter a VIN in the terminal or pass it to Python. vininfo decodes the number and can check its checksum.\n\nAdditional details are available for several makes, including Toyota and Mercedes-Benz. The exact fields vary by manufacturer."
+
+[es]
+summary = "Descubre qué cuentan los diecisiete caracteres del VIN de tu coche."
+description = "Escribe el VIN en la terminal o pásalo a Python. vininfo descifra el número y permite verificar su dígito de control.\n\nPara algunas marcas, como Toyota y Mercedes-Benz, ofrece detalles adicionales que varían según el fabricante."
+
+[zh-Hans]
+summary = "读懂车辆识别码中十七个字符所记录的信息。"
+description = "在终端输入 VIN，或将它传给 Python。vininfo 可以解析号码并核对校验位。\n\n对于丰田、梅赛德斯-奔驰等品牌，还能提取更多信息。具体字段取决于制造商。"

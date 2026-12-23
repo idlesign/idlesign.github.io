@@ -1,0 +1,24 @@
+repositories = ["idlesign/dbf_light"]
+categories = ["data"]
+types = ["lib", "cli"]
+icon = "table-2"
+keywords = ["cli", "dbase", "dbf", "dbf-reader", "foxpro", "python", "python2", "python3", "xbase"]
+
+[links]
+pypi = "https://pypi.org/project/dbf_light/"
+
+[ru]
+summary = "Читайте DBF-таблицы построчно, в том числе файлы с кириллицей."
+description = "Для старой базы dBase или FoxPro не обязательно искать ту программу, в которой её создали. Читайте записи по одной, обращаясь к полям по именам. Поддерживаются в том числе таблицы КЛАДР."
+
+[en]
+summary = "Read DBF tables row by row, including files with Cyrillic text."
+description = "Explore an old dBase or FoxPro table without finding the original application. Read one record at a time and refer to fields by name. The reader also supports Russian KLADR address tables."
+
+[es]
+summary = "Lee tablas DBF fila por fila, incluso si contienen texto en cirílico."
+description = "Consulta una tabla antigua de dBase o FoxPro sin tener que recuperar el programa original. Lee los registros uno a uno y accede a cada campo por su nombre. También admite las tablas de direcciones rusas KLADR."
+
+[zh-Hans]
+summary = "逐行读取 DBF 表格，也支持包含西里尔字母的文件。"
+description = "读取旧的 dBase 或 FoxPro 表格无需找回原始软件。可以逐条读取记录，按名称访问字段，也支持俄罗斯 KLADR 地址表。"

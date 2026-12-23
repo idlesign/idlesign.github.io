@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-siteflags"]
+categories = ["web"]
+types = ["lib"]
+icon = "bookmark"
+keywords = ["bookmark", "bookmarks", "django", "django-app", "flag", "likes", "python", "ratings", "votes"]
+
+[links]
+docs = "https://django-siteflags.readthedocs.io/"
+pypi = "https://pypi.org/project/django-siteflags/"
+
+[ru]
+summary = "Закладки, лайки и голосования для сайтов на Django."
+description = "Сохранить статью на потом, отметить понравившуюся фотографию, проголосовать за предложение — у этих действий много общего. Библиотека позволяет описать такие отметки для разных объектов сайта."
+
+[en]
+summary = "Give users bookmarks, likes or votes on objects in your Django site."
+description = "Save an article for later, like a photograph or vote on an idea. These actions have a lot in common, so you can use the same mechanism to record them on different kinds of site content."
+
+[es]
+summary = "Permite guardar, marcar con «me gusta» o votar elementos de tu sitio Django."
+description = "Guardar un artículo, marcar una foto favorita o votar una propuesta son acciones parecidas. Usa un mismo mecanismo para registrar estas marcas en distintos tipos de contenido."
+
+[zh-Hans]
+summary = "让用户在 Django 网站上收藏、点赞或投票。"
+description = "收藏文章、给照片点赞、为提议投票，这些操作有不少共同之处。可以用同一种机制记录用户在不同内容上留下的标记。"

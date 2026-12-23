@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-etc"]
+categories = ["web"]
+types = ["lib"]
+icon = "wrench"
+keywords = ["django", "django-app", "gravatar", "miscellaneous", "python", "template-tags", "toolbox", "utils"]
+
+[links]
+docs = "https://django-etc.readthedocs.io/"
+pypi = "https://pypi.org/project/django-etc/"
+
+[ru]
+summary = "Адрес сайта без объекта запроса, поля с вариантами из Enum и свои страницы в админке Django."
+description = "Когда письмо уходит из фоновой задачи, get_site_url помогает собрать ссылку даже без объекта запроса. Для полей модели можно брать варианты из перечисления Python, а в админку — встраивать собственные страницы с формами.\n\nЕсть и другие мелочи: например, всем полям формы можно разом назначить HTML-атрибуты."
+
+[en]
+summary = "Get the site URL without a request, draw field choices from an Enum and build custom Django admin pages."
+description = "Writing an email in a background job? get_site_url helps you build links even without a request. Python enums can supply model field choices, and custom admin pages can collect user input.\n\nThere are smaller shortcuts too, like setting HTML attributes on every widget in a form at once."
+
+[es]
+summary = "Obtén la URL sin una petición, usa Enum para las opciones de un campo y crea páginas para el panel de Django."
+description = "Al enviar correo desde una tarea en segundo plano, get_site_url ayuda a crear enlaces sin una petición. Puedes definir las opciones de un campo con una enumeración de Python y crear páginas con formularios en el panel de administración.\n\nTambién puedes aplicar atributos HTML a todos los controles de un formulario a la vez."
+
+[zh-Hans]
+summary = "无需请求对象即可获取站点网址，还能用 Enum 定义字段选项，在 Django 后台添加自定义页面。"
+description = "后台任务发送邮件时，即使没有请求对象，也能用 get_site_url 拼出链接。模型字段的选项可以来自 Python 枚举，管理后台也可以加入带表单的自定义页面。\n\n还有一些实用的小工具，比如一次为表单中的所有控件设置 HTML 属性。"

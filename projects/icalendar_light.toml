@@ -1,0 +1,24 @@
+repositories = ["idlesign/icalendar_light"]
+categories = ["data"]
+types = ["lib", "cli"]
+icon = "calendar-days"
+keywords = ["calendar", "icalendar", "icalendar-parsing", "ics", "parser", "python", "python3"]
+
+[links]
+pypi = "https://pypi.org/project/icalendar_light/"
+
+[ru]
+summary = "Читайте события из календаря .ics по одному, не загружая весь файл в память."
+description = "Если из большого календаря нужны лишь несколько встреч, весь файл разбирать незачем. Библиотека читает события из файла .ics по очереди, а вы выбираете нужные поля."
+
+[en]
+summary = "Read events from an .ics calendar one at a time without loading the entire file."
+description = "Exported a schedule and want to use it in your program? Pass the .ics file to the reader and walk through events one at a time, keeping just the fields you need."
+
+[es]
+summary = "Lee los eventos de un calendario .ics uno a uno sin cargar todo el archivo en memoria."
+description = "¿Quieres aprovechar en tu programa un calendario exportado? Entrega el archivo .ics al lector y recorre los eventos uno a uno, escogiendo los campos que necesites."
+
+[zh-Hans]
+summary = "逐个读取 .ics 日历事件，无需将整个文件载入内存。"
+description = "想在程序中使用导出的日程表？把 .ics 文件交给读取器，逐项遍历事件，选取需要的字段。"

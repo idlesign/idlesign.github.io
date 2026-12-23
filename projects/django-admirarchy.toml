@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-admirarchy"]
+categories = ["web"]
+types = ["lib"]
+icon = "folder-tree"
+keywords = ["admin", "django", "django-admin", "hierarchy", "mptt", "navigation-drawer", "nested-sets", "python", "tree"]
+
+[links]
+docs = "https://django-admirarchy.readthedocs.io/"
+pypi = "https://pypi.org/project/django-admirarchy/"
+
+[ru]
+summary = "Пара строк кода — и ваша иерархическая модель в админке Django выглядит как дерево папок."
+description = "Вместо длинного списка всех объектов вы видите один уровень иерархии за раз. Можно открывать ветви и возвращаться к родительским объектам, как в файловом менеджере. Менять саму модель не нужно."
+
+[en]
+summary = "Turn a hierarchical model into a browsable tree in Django admin with just a couple of lines of code."
+description = "Instead of one long list of records, you see one level at a time. Open a branch or go back to its parent just as you would in a file manager. Your model stays unchanged."
+
+[es]
+summary = "Con un par de líneas de código, recorre tu modelo jerárquico en el panel de Django como un árbol de carpetas."
+description = "En lugar de una larga lista de registros, ves un nivel cada vez. Puedes abrir una rama o volver al nivel superior como en un explorador de archivos, sin modificar el modelo."
+
+[zh-Hans]
+summary = "只需两行代码，就能在 Django 后台像浏览文件夹一样查看层级模型。"
+description = "不必在一长串记录里翻找，每次只看当前层级。像使用文件管理器一样进入分支、返回上一级，原有模型无需改动。"

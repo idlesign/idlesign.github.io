@@ -1,0 +1,21 @@
+repositories = ["idlesign/FP30X-Companion"]
+categories = ["media", "personal", "learn"]
+types = ["app"]
+icon = "piano"
+keywords = ["android", "android-application", "bluetooth", "digital-piano", "fp-30", "fp-30x", "kotlin", "midi", "piano", "roland"]
+
+[ru]
+summary = "Сочетайте тембры Roland FP-30X, делите клавиатуру на две зоны и записывайте игру с Android."
+description = "В каталоге 321 тембр. Можно наложить струнные на фортепиано или выбрать для каждой руки свой инструмент. Любимые сочетания удобно сохранять к следующему занятию.\n\nПо Bluetooth можно записывать исполнение в MIDI, а при совместимом подключении по USB — одновременно в MIDI и WAV."
+
+[en]
+summary = "Layer tones, split the keyboard and record your Roland FP-30X from Android."
+description = "Choose from 321 tones. Layer strings over a piano or give each hand its own instrument. Save your favorite combinations for the next practice session.\n\nRecord MIDI over Bluetooth, or capture MIDI and WAV together with a compatible USB connection."
+
+[es]
+summary = "Combina sonidos, divide el teclado y graba tus interpretaciones en el Roland FP-30X desde Android."
+description = "Hay 321 sonidos para elegir. Superpón cuerdas al piano o asigna un instrumento distinto a cada mano. Guarda tus combinaciones favoritas para el próximo ensayo.\n\nGraba en MIDI por Bluetooth o en MIDI y WAV a la vez con una conexión USB compatible."
+
+[zh-Hans]
+summary = "用 Android 设备为 Roland FP-30X 叠加音色、划分键盘区域并录制演奏。"
+description = "从 321 种音色中挑选，在钢琴声上叠加弦乐，或让左右手分别演奏不同的乐器。喜欢的组合可以保存下来，下次练习时直接使用。\n\n通过蓝牙可以录制 MIDI，使用兼容的 USB 连接还可以同时录制 MIDI 和 WAV。"

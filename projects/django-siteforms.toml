@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-siteforms"]
+categories = ["web"]
+types = ["lib"]
+icon = "panels-top-left"
+keywords = ["bootstrap4", "crud", "django", "django-app", "django-application", "form-builder", "forms"]
+
+[links]
+docs = "https://django-siteforms.readthedocs.io/"
+pypi = "https://pypi.org/project/django-siteforms/"
+
+[ru]
+summary = "Создавайте формы и фильтры для Django с поддержкой Bootstrap и daisyUI на базе Tailwind CSS."
+description = "Форму для фильтрации списка можно собрать прямо в Python. Например, посетитель выбирает автора и диапазон дат, а форма отбирает подходящие статьи из QuerySet.\n\nВ обычных формах так же удобно группировать поля, вкладывать одну форму в другую и оставлять часть значений только для чтения. Для оформления есть готовые стили под Bootstrap и daisyUI на базе Tailwind CSS."
+
+[en]
+summary = "Build Django forms and filters with support for Bootstrap and Tailwind CSS."
+description = "Build a list filter as a Django form right in Python. A reader picks an author and a date range, for example, and the form narrows the QuerySet to matching articles.\n\nGroup fields, nest forms and mark selected values as read-only. Built-in styles cover Bootstrap and daisyUI on Tailwind CSS."
+
+[es]
+summary = "Crea formularios y filtros para Django con Bootstrap o Tailwind CSS."
+description = "Crea en Python un formulario para filtrar una lista. Por ejemplo, el lector elige un autor y un intervalo de fechas, y el formulario selecciona los artículos correspondientes del QuerySet.\n\nTambién puedes agrupar campos, anidar formularios y marcar valores de solo lectura. Hay estilos para Bootstrap y daisyUI con Tailwind CSS."
+
+[zh-Hans]
+summary = "借助 Bootstrap 或 Tailwind CSS 构建 Django 表单和筛选器。"
+description = "直接用 Python 就能创建列表筛选表单。比如，读者选择作者和日期范围，表单就会从 QuerySet 中筛出符合条件的文章。\n\n还可以给字段分组、嵌套表单，或把部分字段设为只读。内置样式支持 Bootstrap 和基于 Tailwind CSS 的 daisyUI。"

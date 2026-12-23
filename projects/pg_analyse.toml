@@ -1,0 +1,24 @@
+repositories = ["idlesign/pg_analyse"]
+categories = ["data", "ops"]
+types = ["lib", "cli"]
+icon = "database"
+keywords = ["analyser", "database", "dba", "indexes", "performance", "postgresql", "postgresql-indexes", "python", "python3"]
+
+[links]
+pypi = "https://pypi.org/project/pg_analyse/"
+
+[ru]
+summary = "Находите узкие места в PostgreSQL: от медленных запросов до неудачного набора индексов."
+description = "Где у PostgreSQL узкое место? В отчёте видны самые медленные запросы и признаки того, что базу можно настроить лучше: таблицы без первичных ключей, недостающие индексы и те, что дублируют друг друга или занимают лишнее место.\n\nРезультаты удобно просматривать в терминале в виде таблицы. Для автоматических проверок в CI есть вывод в JSON."
+
+[en]
+summary = "Spot PostgreSQL bottlenecks, from slow queries to missing or redundant indexes."
+description = "Where is PostgreSQL slowing down? The report highlights the slowest queries and points to database design and configuration issues: tables without primary keys, missing indexes, duplicates and index bloat.\n\nRead the results as a table in the terminal or use JSON output for automated checks in CI."
+
+[es]
+summary = "Detecta cuellos de botella en PostgreSQL, desde consultas lentas hasta índices ausentes o redundantes."
+description = "¿Dónde está el cuello de botella en PostgreSQL? El informe señala las consultas más lentas y posibles problemas de configuración: tablas sin clave primaria, índices que faltan, se duplican o consumen demasiado espacio.\n\nConsulta los resultados en una tabla en la terminal o usa la salida JSON para automatizar las comprobaciones en la integración continua."
+
+[zh-Hans]
+summary = "查找 PostgreSQL 性能瓶颈，从慢查询到缺失或重复的索引。"
+description = "PostgreSQL 的性能瓶颈在哪里？报告列出最慢的查询，帮你发现数据库配置中值得优化的地方，例如缺少主键的表、缺失的索引，以及重复或膨胀的索引。\n\n在终端里可以直接阅读表格，也可以输出 JSON，在持续集成中自动检查。"

@@ -1,0 +1,24 @@
+repositories = ["idlesign/steampak"]
+categories = ["dev"]
+types = ["lib", "cli"]
+icon = "joystick"
+keywords = ["api-client", "binding", "games", "python", "steam", "steam-api", "steam-web-api", "wrapper"]
+
+[links]
+pypi = "https://pypi.org/project/steampak/"
+
+[ru]
+summary = "Подключайте игры на Python к Steam и обращайтесь к Steam Web API."
+description = "В комплекте есть и средства для взаимодействия игры с библиотекой Steam, и клиент для запросов к веб-службам. Выбирайте нужную часть в зависимости от того, где работает ваша программа."
+
+[en]
+summary = "Connect a Python game to Steam features or query the Steam Web API."
+description = "Use the bindings when a game needs to talk to the Steam library. For a program that calls Steam’s online services, use the Web API client instead."
+
+[es]
+summary = "Integra funciones de Steam en un juego de Python o consulta la API web de Steam."
+description = "Usa los enlaces a la biblioteca de Steam cuando los necesite el juego. Para programas que consultan servicios en línea, elige el cliente de la API web."
+
+[zh-Hans]
+summary = "为 Python 游戏接入 Steam 功能，或调用 Steam Web API。"
+description = "游戏需要调用 Steam 库时，可以使用 Python 绑定。如果程序要访问在线服务，则可以选用 Web API 客户端。"

@@ -1,0 +1,25 @@
+repositories = ["idlesign/deneg"]
+categories = ["personal"]
+types = ["webapp"]
+icon = "wallet"
+keywords = ["accounting", "cash", "django", "double-entry-accounting", "finances", "personal-finance", "python", "self-hosted"]
+
+[links]
+site = "https://idlesign.github.io/deneg/"
+pypi = "https://pypi.org/project/deneg/"
+
+[ru]
+summary = "Ведите учёт доходов и расходов и следите за остатками на счетах."
+description = "У каждого счёта своя валюта. В журнале можно отмечать переводы между счетами в одной валюте. Остатки deneg рассчитывает по записям.\n\nСравнивайте расходы по категориям за месяц или год. Журнал открывается в браузере, а все записи хранятся на вашем компьютере или сервере."
+
+[en]
+summary = "Keep track of income, spending and the balance of each account."
+description = "Each account has its own currency. You can record transfers between accounts in the same currency. deneg calculates your balances from the ledger.\n\nCompare spending by category from one month or year to the next. The ledger opens in your browser and your records stay on your own computer or server."
+
+[es]
+summary = "Lleva un registro de tus ingresos y gastos y consulta el saldo de cada cuenta."
+description = "Cada cuenta tiene su propia moneda. Puedes anotar transferencias entre cuentas de la misma moneda. deneg calcula los saldos a partir de los movimientos.\n\nCompara los gastos por categoría de un mes o un año a otro. El diario se abre en el navegador y los datos se guardan en tu ordenador o servidor."
+
+[zh-Hans]
+summary = "记录每一笔收支，随时查看各个账户的余额。"
+description = "每个账户都有自己的币种。只有币种相同的账户之间才能记录转账。deneg 会根据账本中的记录计算余额。\n\n按类别对比不同月份或年份的开支。打开浏览器就能记账，数据保存在自己的电脑或服务器上。"

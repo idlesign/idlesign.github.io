@@ -1,0 +1,25 @@
+repositories = ["idlesign/torrt"]
+categories = ["personal"]
+types = ["cli", "lib"]
+icon = "refresh-cw"
+keywords = ["automation", "bittorrent", "deluge", "python", "rss", "torrent", "torrent-downloader", "torrent-management", "tracker", "transmission", "utorrent"]
+
+[links]
+docs = "https://torrt.readthedocs.io/"
+pypi = "https://pypi.org/project/torrt/"
+
+[ru]
+summary = "Следите за изменениями раздач на трекерах-форумах и обновляйте их автоматически."
+description = "В раздаче появилась новая серия? torrt следит за выбранными темами на трекерах, замечает обновления и поручает торрент-клиенту докачать новые файлы.\n\nПрограмма работает с Transmission, qBittorrent, µTorrent и Deluge. Для Deluge понадобится расширение deluge-webapi."
+
+[en]
+summary = "Track changes to torrents on forum-style trackers and automate updates."
+description = "A new episode in a torrent you’re following? torrt watches the selected tracker threads, detects updates and tells your torrent client to download the new files automatically.\n\nIt works with Transmission, qBittorrent, µTorrent and Deluge. Deluge requires the deluge-webapi plugin."
+
+[es]
+summary = "Detecta cambios en torrents de foros y automatiza las actualizaciones."
+description = "¿Han añadido un episodio a un torrent que sigues? torrt vigila los hilos que elijas en los rastreadores, detecta los cambios y encarga a tu cliente de BitTorrent la descarga automática de los archivos nuevos.\n\nFunciona con Transmission, qBittorrent, µTorrent y Deluge. Para Deluge se necesita el complemento deluge-webapi."
+
+[zh-Hans]
+summary = "跟踪论坛式种子站的资源变化并自动更新种子。"
+description = "关注的种子又更新了一集？torrt 会跟踪你选定的种子发布帖，发现更新后自动通知下载客户端补下新增的文件。\n\n支持 Transmission、qBittorrent、µTorrent 和 Deluge。使用 Deluge 时需要安装 deluge-webapi 插件。"

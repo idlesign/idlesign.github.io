@@ -1,0 +1,25 @@
+repositories = ["idlesign/narrow"]
+categories = ["test", "ops"]
+types = ["cli"]
+icon = "gauge"
+keywords = ["benchmark-framework", "benchmarks", "http", "load-testing", "nginx", "performance", "python", "python-web", "python3", "ssl", "uwsgi"]
+
+[links]
+site = "https://idlesign.github.io/narrow/"
+pypi = "https://pypi.org/project/narrow/"
+
+[ru]
+summary = "Сравнивайте пропускную способность Python-сервисов на разных стендах по интерактивным отчётам."
+description = "Измеряйте, сколько запросов в секунду обслуживает WSGI-приложение на стенде с uWSGI или nginx. Вместе с интерактивным отчётом сохраняются исходные результаты, чтобы позднее можно было проверить выводы."
+
+[en]
+summary = "Compare Python web server throughput with repeatable runs and interactive reports."
+description = "Run a WSGI application on a uWSGI or nginx test setup and measure how many requests it can serve. Alongside the interactive report, keep the raw results so you can check your conclusions later."
+
+[es]
+summary = "Compara el rendimiento de servidores web de Python con pruebas repetibles e informes interactivos."
+description = "Ejecuta una aplicación WSGI en un entorno de prueba con uWSGI o nginx y mide cuántas peticiones atiende. Junto al informe interactivo se conservan los resultados originales para revisar las conclusiones."
+
+[zh-Hans]
+summary = "重复运行基准测试，通过交互报告比较 Python Web 服务的吞吐量。"
+description = "在 uWSGI 或 nginx 测试环境中运行 WSGI 应用，测量它能处理多少请求。除交互报告外还会保留原始结果，便于日后复核。"

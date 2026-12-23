@@ -1,0 +1,24 @@
+repositories = ["idlesign/ctyped"]
+categories = ["dev"]
+types = ["lib"]
+icon = "braces"
+keywords = ["annotations", "code-generation", "ctypes", "ffi", "python", "python3", "shared-library", "typehinting"]
+
+[links]
+pypi = "https://pypi.org/project/ctyped/"
+
+[ru]
+summary = "Описывайте интерфейсы Си в Python с помощью аннотаций типов и создавайте заготовки из файлов .so."
+description = "При работе с ctypes обычно приходится отдельно задавать типы аргументов и результата. В ctyped они видны прямо в объявлении функции. А по файлу .so можно сгенерировать заготовку для вызова нужной функции."
+
+[en]
+summary = "Describe the C interfaces of shared libraries in .so files with Python type hints."
+description = "With ctypes, you normally set argument and return types separately. With ctyped they live in the function signature. A generator can draft a binding for a function in a .so file."
+
+[es]
+summary = "Describe las interfaces de C de las bibliotecas .so con anotaciones de tipos de Python."
+description = "Con ctypes se suelen indicar por separado los tipos de los argumentos y del valor de retorno. Con ctyped quedan en la firma de la función. A partir del archivo .so puedes generar un primer borrador para llamar a la función."
+
+[zh-Hans]
+summary = "用 Python 类型注解描述 .so 动态库的 C 接口。"
+description = "使用 ctypes 时，通常要单独设置参数和返回值的类型。ctyped 让你把这些类型直接写在函数签名里，还能根据 .so 文件中的函数生成调用代码的初稿。"

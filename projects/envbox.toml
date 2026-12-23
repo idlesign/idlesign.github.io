@@ -1,0 +1,25 @@
+repositories = ["idlesign/envbox"]
+categories = ["dev", "ops"]
+types = ["lib", "cli"]
+icon = "settings-2"
+keywords = ["12factorapp", "app-config", "config", "configuration", "configuration-management", "django", "dotenv", "envfile", "environment", "environment-configuration", "environments", "python", "settings"]
+
+[links]
+docs = "https://envbox.readthedocs.io/"
+pypi = "https://pypi.org/project/envbox/"
+
+[ru]
+summary = "Автоматически подбирайте файл .env и модуль настроек Python под текущее окружение."
+description = "На рабочем компьютере приложению нужны одни настройки, на сервере — другие. envbox определяет окружение по переменной PYTHON_ENV или файлу environment и помогает загрузить нужный модуль.\n\nКоманда envbox probe показывает, какое окружение распознала библиотека."
+
+[en]
+summary = "Load the right .env file and Python settings module automatically for each environment."
+description = "Your laptop and your server may need different settings. envbox checks PYTHON_ENV or the environment file to identify the environment and helps import the corresponding module.\n\nRun envbox probe to see which environment it detected."
+
+[es]
+summary = "Carga automáticamente el archivo .env y el módulo de configuración de Python que corresponden a cada entorno."
+description = "Tu ordenador y el servidor pueden necesitar ajustes distintos. envbox identifica el entorno mediante la variable PYTHON_ENV o el archivo environment y ayuda a importar el módulo adecuado.\n\nCon envbox probe puedes consultar qué entorno ha detectado."
+
+[zh-Hans]
+summary = "根据当前环境自动加载对应的 .env 文件和 Python 配置模块。"
+description = "开发机和服务器往往需要不同的配置。envbox 根据 PYTHON_ENV 变量或 environment 文件识别环境，帮你导入对应的模块。\n\n运行 envbox probe 即可查看识别结果。"

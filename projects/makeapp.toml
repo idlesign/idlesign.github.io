@@ -1,0 +1,25 @@
+repositories = ["idlesign/makeapp"]
+categories = ["dev"]
+types = ["cli"]
+icon = "box"
+keywords = ["boilerplate", "bootstrapper", "cli", "packaging", "project-template", "python", "scaffold"]
+
+[links]
+docs = "https://makeapp.readthedocs.io/"
+pypi = "https://pypi.org/project/makeapp/"
+
+[ru]
+summary = "От первой строки кода до выпуска на PyPI — одна утилита для работы над проектом на Python."
+description = "С чего начинать новый проект на Python? У makeapp на этот счёт есть простые соглашения и разумные настройки по умолчанию. Код живёт в src, а для тестов, документации и журнала изменений уже отведено место.\n\nОдна команда создаёт проект, настраивает Git и готовит виртуальное окружение. Тем же инструментом можно запускать тесты и выпускать новые версии."
+
+[en]
+summary = "Take a Python project from its first line of code to PyPI with one command-line tool."
+description = "Starting a Python project is simpler when the small decisions are already made. makeapp follows familiar conventions and sensible defaults: code goes in src, with a place for tests, documentation and a changelog.\n\nOne command sets up the project, Git and a virtual environment. The same tool runs tests and publishes releases."
+
+[es]
+summary = "Desde la primera línea de Python hasta la publicación en PyPI con una sola herramienta."
+description = "Empezar un proyecto en Python es más sencillo con unas convenciones claras y valores predeterminados razonables. makeapp sitúa el código en src y reserva un lugar para las pruebas, la documentación y el historial de cambios.\n\nUn solo comando prepara el proyecto, Git y el entorno virtual. La misma herramienta sirve para ejecutar pruebas y publicar versiones."
+
+[zh-Hans]
+summary = "从第一行 Python 代码到发布至 PyPI，用一款命令行工具就够了。"
+description = "新建 Python 项目时，makeapp 遵循常用约定，提供合理的默认设置，省去了不少琐碎的选择。源码放在 src 下，测试、文档和更新日志也各有其位。\n\n一条命令就能创建项目、初始化 Git 并准备好虚拟环境。运行测试和发布新版本也可以用同一个工具完成。"

@@ -1,0 +1,24 @@
+repositories = ["idlesign/sponsrdump"]
+categories = ["personal", "media", "backups"]
+types = ["cli"]
+icon = "archive"
+keywords = ["backup", "cli", "downloader", "dump", "python", "sponsor", "sponsr"]
+
+[links]
+pypi = "https://pypi.org/project/sponsrdump/"
+
+[ru]
+summary = "Сохраняйте на диске статьи, подкасты и видео из своих подписок на Sponsr."
+description = "Чтобы в дороге послушать несколько выпусков любимого подкаста, можно заранее сделать локальную копию. Утилита работает с материалами, к которым у вас уже есть доступ по подписке."
+
+[en]
+summary = "Keep local copies of articles, podcasts and videos from your Sponsr subscriptions."
+description = "Pack a few episodes of your favourite podcast before a trip. The tool makes local copies of material you already have access to through your subscription."
+
+[es]
+summary = "Guarda copias locales de artículos, pódcast y vídeos de tus suscripciones a Sponsr."
+description = "Antes de salir de viaje, guarda varios episodios de tu pódcast favorito. La herramienta crea copias locales del material al que ya tienes acceso con tu suscripción."
+
+[zh-Hans]
+summary = "将已订阅的 Sponsr 文章、播客和视频保存到本地。"
+description = "出门之前，可以把喜欢的播客下载几期带在路上听。工具会为订阅范围内已有访问权限的内容制作本地副本。"

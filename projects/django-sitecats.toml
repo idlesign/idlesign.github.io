@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-sitecats"]
+categories = ["web"]
+types = ["lib"]
+icon = "folders"
+keywords = ["categories", "categorization", "django", "django-app", "navigation", "python", "tagcloud", "tags", "taxonomy"]
+
+[links]
+docs = "https://django-sitecats.readthedocs.io/"
+pypi = "https://pypi.org/project/django-sitecats/"
+
+[ru]
+summary = "Объединяйте теги в дерево рубрик и назначайте метки материалам из разных приложений Django."
+description = "Пока тегов немного, их удобно выбирать из списка. Когда счёт идёт на сотни, нужную метку проще искать по веткам дерева: например, «Музыка → Клавишные → Фортепиано». Одними и теми же рубриками могут пользоваться разные приложения сайта."
+
+[en]
+summary = "Organize tags into a tree of categories and label content across Django apps."
+description = "A short list of tags is easy to scan. With hundreds of labels, it helps to follow a path like Music → Keyboards → Piano. Different apps on the same site can share that hierarchy."
+
+[es]
+summary = "Agrupa etiquetas en un árbol de categorías y clasifica contenidos de varias aplicaciones Django."
+description = "Una lista corta de etiquetas se recorre de un vistazo. Cuando hay cientos, resulta más fácil seguir una ruta como Música → Teclados → Piano. Varias aplicaciones del sitio pueden compartir la misma jerarquía."
+
+[zh-Hans]
+summary = "将标签整理成分类树，为不同 Django 应用中的内容打上标签。"
+description = "标签不多时，扫一眼列表就能找到。等到有了几百个标签，沿着“音乐 → 键盘乐器 → 钢琴”这样的路径查找就方便多了。站点中的多个应用可以共用这棵分类树。"

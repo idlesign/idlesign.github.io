@@ -1,0 +1,24 @@
+repositories = ["idlesign/keybind"]
+categories = ["dev"]
+types = ["lib", "cli"]
+icon = "keyboard"
+keywords = ["global-hotkeys", "hotkeys", "keybindings", "linux", "python", "unix", "x11", "xlib"]
+
+[links]
+pypi = "https://pypi.org/project/keybind/"
+
+[ru]
+summary = "Назначайте глобальные сочетания клавиш в X Window System для функций Python или команд оболочки."
+description = "Пусть сочетание клавиш запускает программу, даже когда активно чужое окно. Для разовой настройки хватит команды в терминале, а для собственного приложения можно связать клавиши с функциями Python."
+
+[en]
+summary = "Bind global X Window System shortcuts to Python functions or shell commands."
+description = "Launch a program with a shortcut even when another window has focus. Set a binding from the terminal or connect key combinations to Python functions inside an app."
+
+[es]
+summary = "Asigna atajos globales de X Window System a funciones de Python o comandos del sistema."
+description = "Abre un programa con un atajo aunque esté activa otra ventana. Configúralo en la terminal o asocia las teclas con funciones de Python dentro de tu aplicación."
+
+[zh-Hans]
+summary = "为 Python 函数或终端命令设置 X Window System 全局快捷键。"
+description = "即使当前焦点在另一个窗口，也能用快捷键启动程序。可以从终端设置按键绑定，或在应用中把按键组合关联到 Python 函数。"

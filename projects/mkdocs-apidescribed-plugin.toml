@@ -1,0 +1,25 @@
+repositories = ["idlesign/mkdocs-apidescribed-plugin"]
+categories = ["dev"]
+types = ["plugin"]
+icon = "book-open-text"
+keywords = ["api", "docs-generator", "documentation", "generator", "mkdocs", "mkdocs-plugin", "python-api"]
+
+[links]
+docs = "https://mkdocs-apidescribed-plugin.readthedocs.org/"
+pypi = "https://pypi.org/project/mkdocs-apidescribed-plugin/"
+
+[ru]
+summary = "Собирайте справочник по API из кода Python прямо на сайте MkDocs."
+description = "В тексте документации достаточно указать, какие объекты Python нужно описать. При сборке сайта расширение добавит справочные материалы на нужную страницу. Подходит в том числе для Material for MkDocs."
+
+[en]
+summary = "Generate Python API documentation directly inside your MkDocs site."
+description = "Choose which Python objects to document in the page source. When MkDocs builds the site, the plugin inserts the reference material at that point. It also works with Material for MkDocs."
+
+[es]
+summary = "Genera documentación de la API a partir del código Python en tu sitio MkDocs."
+description = "Indica en el texto de la página qué objetos de Python quieres documentar. Al compilar el sitio, MkDocs inserta la referencia en ese lugar. También funciona con Material for MkDocs."
+
+[zh-Hans]
+summary = "在 MkDocs 站点中直接从 Python 代码生成 API 文档。"
+description = "在文档源文件中标明需要介绍的 Python 对象。MkDocs 构建站点时，插件会在指定位置插入参考文档，也支持 Material for MkDocs。"

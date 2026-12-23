@@ -1,0 +1,24 @@
+repositories = ["idlesign/deluge-webapi"]
+categories = ["dev"]
+types = ["plugin"]
+icon = "plug"
+keywords = ["api", "deluge", "deluge-plugin", "json-api", "python", "torrents", "webui"]
+
+[links]
+pypi = "https://pypi.org/project/deluge-webapi/"
+
+[ru]
+summary = "Управляйте Deluge из своих программ через JSON API для веб-интерфейса."
+description = "Расширение для Deluge WebUI позволяет обращаться к клиенту из собственных программ. Команды и ответы передаются в JSON, так что для автоматизации не нужно воспроизводить действия в браузере."
+
+[en]
+summary = "Control Deluge from your own tools through a JSON API for its web interface."
+description = "Install the extension in Deluge WebUI and talk to the client from your own programs. Requests and responses use JSON, so there’s no need to automate clicks in a browser."
+
+[es]
+summary = "Controla Deluge desde tus herramientas con una API JSON para su interfaz web."
+description = "Instala la extensión de Deluge WebUI y comunícate con el cliente desde tus programas. Las peticiones y respuestas usan JSON, sin necesidad de simular clics en el navegador."
+
+[zh-Hans]
+summary = "通过 Deluge 网页界面的 JSON API，在自己的程序中控制 Deluge。"
+description = "给 Deluge WebUI 安装扩展后，就能从自己的程序访问客户端。请求和响应都使用 JSON，不必模拟浏览器中的点击操作。"

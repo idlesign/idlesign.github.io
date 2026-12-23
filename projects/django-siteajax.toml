@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-siteajax"]
+categories = ["web"]
+types = ["lib"]
+icon = "mouse-pointer-click"
+keywords = ["ajax", "django", "django-application", "htmx", "htmx-django", "javascript", "python", "xhr"]
+
+[links]
+docs = "https://django-siteajax.readthedocs.io/"
+pypi = "https://pypi.org/project/django-siteajax/"
+
+[ru]
+summary = "Делайте страницы Django интерактивными с помощью htmx прямо в разметке HTML."
+description = "Поиск по мере ввода, бесконечная лента, редактирование прямо в таблице — с htmx всё это можно описывать в HTML без отдельных обработчиков на JavaScript.\n\nНа стороне Django достаточно связать элемент страницы с функцией на Python. Декоратор ajax_dispatch направит запрос нужному обработчику, а тот может вернуть обычный фрагмент шаблона."
+
+[en]
+summary = "Make Django pages interactive with htmx attributes right in your HTML."
+description = "Live search, infinite scrolling and inline table edits are all within reach of a few htmx attributes in HTML. There’s no need to write a JavaScript handler for each interaction.\n\nOn the Django side, map an element to a Python function. The ajax_dispatch decorator routes the request to that function, which can return a rendered template fragment."
+
+[es]
+summary = "Dale vida a tus páginas de Django con atributos de htmx en el propio HTML."
+description = "Búsquedas mientras escribes, desplazamiento infinito y edición en la propia tabla: con htmx puedes describir estas interacciones en HTML sin escribir un manejador de JavaScript para cada una.\n\nEn Django basta con asociar un elemento a una función de Python. El decorador ajax_dispatch le envía la petición y la función puede devolver un fragmento de plantilla ya renderizado."
+
+[zh-Hans]
+summary = "直接在 HTML 中写入 htmx 属性，为 Django 页面添加交互功能。"
+description = "边输入边搜索、滚动到底部自动加载、直接在表格里编辑，这些交互都能用 HTML 中的 htmx 属性来描述，无需逐个编写 JavaScript 事件处理函数。\n\n在 Django 端，只需将页面元素对应到 Python 函数。ajax_dispatch 装饰器会把请求交给这个函数，函数返回渲染好的模板片段即可。"

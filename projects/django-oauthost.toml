@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-oauthost"]
+categories = ["web"]
+types = ["lib"]
+icon = "key"
+keywords = ["api", "authentication", "authorization", "django", "django-app", "oauth2", "oauth2-server", "provider", "python"]
+
+[links]
+docs = "https://django-oauthost.readthedocs.io/"
+pypi = "https://pypi.org/project/django-oauthost/"
+
+[ru]
+summary = "Выдавайте приложениям токены доступа с собственного сервера OAuth на Django."
+description = "Пригодится, если сторонним приложениям нужен доступ к вашему API от имени пользователя. Сайт сам выдаёт токены доступа. Для обратной задачи — входа на ваш сайт через чужой сервис — нужен клиент OAuth."
+
+[en]
+summary = "Turn a Django site into an OAuth server that issues access tokens to clients."
+description = "Use this when other applications need permission to call your API on a user’s behalf. Your site issues the tokens. Signing people in through an external provider is the reverse role and calls for an OAuth client."
+
+[es]
+summary = "Convierte tu sitio Django en un servidor OAuth que emite tokens de acceso."
+description = "Úsalo cuando otras aplicaciones necesiten acceder a tu API en nombre de un usuario. Tu sitio emite los tokens. Para iniciar sesión mediante un proveedor externo se necesita la pieza inversa: un cliente OAuth."
+
+[zh-Hans]
+summary = "让 Django 网站成为 OAuth 服务器，为客户端签发访问令牌。"
+description = "当第三方应用需要代表用户调用你的 API 时，由你的网站签发访问令牌。如果需求是借助外部平台登录你的网站，则需要 OAuth 客户端。"

@@ -1,0 +1,25 @@
+repositories = ["idlesign/mkdocs-navsorted-plugin"]
+categories = ["dev"]
+types = ["plugin"]
+icon = "list-ordered"
+keywords = ["documentation", "mkdocs", "mkdocs-plugin", "nav", "navigation", "sorting"]
+
+[links]
+docs = "https://mkdocs-navsorted-plugin.readthedocs.org/"
+pypi = "https://pypi.org/project/mkdocs-navsorted-plugin/"
+
+[ru]
+summary = "Управляйте порядком страниц MkDocs с помощью номеров в именах файлов вместо списка в YAML."
+description = "После подключения плагина MkDocs сам расставляет страницы и разделы в меню по номерам в начале имён файлов и папок. Дополнительные настройки не нужны.\n\nНапример, 10_quickstart.md окажется перед 20_examples.md. Если между ними появится 15_install.md, при следующей сборке он займёт своё место без правок в YAML."
+
+[en]
+summary = "Order MkDocs navigation with numbered file names instead of maintaining a YAML list."
+description = "Once the plugin is enabled, MkDocs automatically orders pages and sections by the numbers at the start of file and folder names. No further configuration is needed.\n\nFor example, 10_quickstart.md comes before 20_examples.md. Add 15_install.md and the next build puts it between them without a single YAML edit."
+
+[es]
+summary = "Ordena las páginas de MkDocs numerando los archivos, sin mantener una lista en YAML."
+description = "Una vez activado el complemento, MkDocs ordena automáticamente las páginas y secciones según los números que encabezan los nombres de archivos y carpetas. No hace falta configurar nada más.\n\nPor ejemplo, 10_quickstart.md aparece antes de 20_examples.md. Si añades 15_install.md, en la siguiente compilación quedará entre ambos sin tocar el YAML."
+
+[zh-Hans]
+summary = "用文件名前的编号控制 MkDocs 导航顺序，无需维护 YAML 列表。"
+description = "启用插件后，MkDocs 会根据文件名和目录名开头的数字自动排列导航菜单中的页面和分区，无需其他配置。\n\n例如，10_quickstart.md 排在 20_examples.md 前面。新增 15_install.md 后，下次构建时它就会自动排在两者之间，不用修改 YAML。"

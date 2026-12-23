@@ -1,0 +1,24 @@
+repositories = ["idlesign/gitfilesplit"]
+categories = ["dev"]
+types = ["cli"]
+icon = "git-fork"
+keywords = ["cli", "command-line", "git", "git-history", "git-tools", "python", "python3", "splitter"]
+
+[links]
+pypi = "https://pypi.org/project/gitfilesplit/"
+
+[ru]
+summary = "Разделяйте большие файлы на части, сохраняя историю изменений в Git."
+description = "Со временем даже небольшой модуль может вырасти в целую библиотеку. Пора разнести код по разным файлам, но хочется по-прежнему видеть, кто и когда менял каждую строку.\n\nВ командной строке достаточно указать имя исходного файла и имена новых. Утилита сама создаст и объединит временные ветки Git, чтобы история сохранилась у каждой копии."
+
+[en]
+summary = "Split a large file into smaller ones without losing its Git history."
+description = "A small module can grow into a library. When you move its parts into separate files, you still want to know who changed each line and when.\n\nGive gitfilesplit the original path and the new file names. It helps you split the file while preserving the history in Git."
+
+[es]
+summary = "Divide un archivo grande en varios sin perder su historial de Git."
+description = "Un módulo pequeño puede acabar siendo toda una biblioteca. Al repartir el código entre varios archivos, conviene saber quién modificó cada línea y cuándo.\n\nIndica el archivo original y los nuevos nombres en la terminal. gitfilesplit te ayuda a hacer la separación conservando el historial."
+
+[zh-Hans]
+summary = "把大文件拆成几个小文件，保留原来的 Git 历史。"
+description = "一个小模块也可能慢慢长成一整套库。将代码分到不同文件时，你仍希望知道每行代码是谁在什么时候改的。\n\n在命令行中给出原文件的路径和新文件名，gitfilesplit 会帮你拆分文件，保留 Git 中的修改记录。"

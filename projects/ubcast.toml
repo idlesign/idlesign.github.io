@@ -1,0 +1,24 @@
+repositories = ["idlesign/ubcast"]
+categories = ["media", "personal"]
+types = ["app"]
+icon = "cast"
+keywords = ["gstreamer", "lan", "linux", "pipewire", "rust", "screen-sharing", "wayland", "webrtc", "x11"]
+
+[links]
+site = "https://idlesign.github.io/ubcast/"
+
+[ru]
+summary = "Передавайте изображение и звук с компьютера на телевизор по домашней сети."
+description = "Показывайте фотографии, слайды или видео с компьютера под Linux на большом экране. Изображение и звук передаются по локальной сети.\n\nДля просмотра нужен браузер на телевизоре, планшете или телефоне в той же сети. В нём достаточно открыть адрес с PIN-кодом, который показывает ubcast. Отдельное приложение для просмотра не требуется."
+
+[en]
+summary = "Share your computer’s picture and sound with a TV through its browser."
+description = "Share photos, slides or videos from a Linux computer on a larger screen. Picture and sound travel over your local network.\n\nThe receiving TV, tablet or phone needs a browser and must be on the same network. Open the address shown by ubcast, including the PIN. No separate viewer app is needed."
+
+[es]
+summary = "Lleva la imagen y el sonido del ordenador al televisor a través del navegador."
+description = "Muestra fotos, diapositivas o vídeos de tu ordenador Linux en una pantalla grande. La imagen y el sonido viajan por la red local.\n\nEl televisor, la tableta o el móvil necesita un navegador y debe estar en la misma red. Abre en el navegador la dirección que muestra ubcast, incluido el PIN. No hace falta una aplicación adicional."
+
+[zh-Hans]
+summary = "用电视上的浏览器观看电脑画面，同时收听电脑播放的声音。"
+description = "把 Linux 电脑上的照片、幻灯片或视频投到大屏幕上，画面和声音都通过局域网传输。\n\n接收端的电视、平板或手机需要有浏览器，并接入同一网络。在浏览器中打开 ubcast 显示的地址，记得带上 PIN 码。无需另装投屏应用。"

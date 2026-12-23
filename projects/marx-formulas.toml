@@ -1,0 +1,24 @@
+repositories = ["idlesign/marx-formulas"]
+categories = ["learn"]
+types = ["webapp"]
+icon = "chart-spline"
+keywords = ["economics", "education", "interactive", "marxism", "visualization"]
+
+[links]
+site = "https://idlesign.github.io/marx-formulas/"
+
+[ru]
+summary = "Анализируйте формулы Маркса и Энгельса: меняйте исходные условия и сравнивайте результаты."
+description = "Был ли прав Маркс? И при каких условиях его формулы дают тот результат, которого вы ожидаете? В лаборатории можно менять исходные данные и сравнивать расчёты по 41 численной модели.\n\nРядом с формулами Маркса и Энгельса — пояснения, границы применимости каждой модели и ссылки на первоисточники. Все материалы на русском языке."
+
+[en]
+summary = "Analyze formulas by Marx and Engels by changing the assumptions and comparing results."
+description = "Was Marx right? Under what assumptions do his formulas give the results you expect? Change the inputs and compare scenarios across 41 numerical models.\n\nAlongside the formulas of Marx and Engels you’ll find explanations, the limits of each model and links to the original texts. All materials are in Russian."
+
+[es]
+summary = "Analiza las fórmulas de Marx y Engels cambiando los supuestos y comparando los resultados."
+description = "¿Tenía razón Marx? ¿En qué condiciones dan sus fórmulas los resultados que esperas? En el laboratorio puedes cambiar los datos de partida y comparar escenarios con 41 modelos numéricos.\n\nJunto a las fórmulas de Marx y Engels encontrarás explicaciones, los límites de cada modelo y enlaces a los textos originales. Todo el material está en ruso."
+
+[zh-Hans]
+summary = "改变假设条件，对比计算结果，分析马克思和恩格斯著作中的公式。"
+description = "马克思说得对吗？在什么条件下，他的公式会得出你预期的结果？在实验室里，你可以调整初始数据，用 41 个数值模型对比不同情景下的计算结果。\n\n马克思和恩格斯的公式旁附有说明、各模型的适用范围和原文链接。全部资料均为俄文。"

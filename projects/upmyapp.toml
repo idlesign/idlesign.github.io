@@ -1,0 +1,25 @@
+repositories = ["idlesign/upmyapp", "idlesign/upmyapp_client"]
+categories = ["ops", "dev"]
+types = ["cli", "lib"]
+icon = "server"
+keywords = ["deployment", "installer", "linux", "python", "rust", "self-hosted", "systemd", "ubuntu", "updater", "uv"]
+
+[links]
+docs = "https://upmyapp.readthedocs.io/"
+client = "https://upmyapp-client.readthedocs.io/"
+
+[ru]
+summary = "UMA — готовая платформа, с которой проще устанавливать и обновлять приложения на своём сервере."
+description = "Для установки приложения на Python и для обновления до новой версии служит одна и та же команда — uma up. UMA работает с systemd и подходит как для сайтов, так и для фоновых задач.\n\nС помощью upmyapp_client можно прямо в панели управления приложения следить за состоянием служб и просматривать последние ошибки."
+
+[en]
+summary = "UMA is a ready-to-use platform that simplifies installing and updating apps on your server."
+description = "One command, uma up, installs a Python app or updates an existing installation. UMA works with systemd and supports both web apps and background jobs.\n\nWith upmyapp_client you can show service status and recent errors in your app’s own admin panel."
+
+[es]
+summary = "UMA es una plataforma lista para usar que facilita la instalación y actualización de aplicaciones en tu servidor."
+description = "El mismo comando, uma up, sirve para instalar una aplicación de Python y para actualizarla. UMA se integra con systemd y admite tanto aplicaciones web como tareas en segundo plano.\n\nCon upmyapp_client puedes consultar el estado de los servicios y los últimos errores en el panel de tu aplicación."
+
+[zh-Hans]
+summary = "UMA 是一套开箱即用的平台，让你在自己的服务器上轻松安装和更新应用。"
+description = "安装 Python 应用和更新已有版本都只需一条命令：uma up。UMA 与 systemd 配合使用，既支持网站，也支持后台任务。\n\n借助 upmyapp_client，可以在应用自己的管理面板中查看服务状态和最近的错误。"

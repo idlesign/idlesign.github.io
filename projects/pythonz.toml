@@ -1,0 +1,24 @@
+repositories = ["idlesign/pythonz"]
+categories = ["learn"]
+types = ["webapp"]
+icon = "graduation-cap"
+keywords = ["community", "community-project", "django", "programming", "python", "russian", "site", "website"]
+
+[links]
+site = "https://pythonz.net"
+
+[ru]
+summary = "Изучайте Python и делитесь опытом с русскоязычным сообществом на pythonz.net."
+description = "На pythonz.net встречаются те, кто только выбирает первый язык программирования, и те, кто давно пишет на Python. На GitHub можно заглянуть за кулисы площадки и принять участие в её разработке."
+
+[en]
+summary = "Explore Python with a Russian-speaking community on pythonz.net."
+description = "The Russian-language site brings together people choosing a first programming language and those who have written Python for years. Visit GitHub to see how the community site works or contribute to its development."
+
+[es]
+summary = "Aprende Python y comparte experiencias con la comunidad de habla rusa de pythonz.net."
+description = "En pythonz.net se encuentran quienes están eligiendo su primer lenguaje y quienes llevan años escribiendo en Python. En GitHub puedes ver cómo funciona la comunidad de habla rusa y contribuir al desarrollo del sitio."
+
+[zh-Hans]
+summary = "在 pythonz.net 与俄语社区一起学习 Python、交流经验。"
+description = "这个俄语社区既有刚开始选择编程语言的新手，也有使用 Python 多年的开发者。到 GitHub 可以了解网站的实现，或参与开发。"

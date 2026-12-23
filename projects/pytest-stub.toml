@@ -1,0 +1,24 @@
+repositories = ["idlesign/pytest-stub"]
+categories = ["test"]
+types = ["plugin"]
+icon = "shapes"
+keywords = ["mocking", "monkeypatch", "pytest", "pytest-fixtures", "pytest-plugin", "python", "python3", "stub", "stubbing", "testing"]
+
+[links]
+pypi = "https://pypi.org/project/pytest-stub/"
+
+[ru]
+summary = "Подменяйте модули и атрибуты заглушками, чтобы запускать тесты без установки всех зависимостей."
+description = "Что делать, если на машине для тестов нет нужного модуля? Достаточно заглушки с теми свойствами, к которым обращается проверяемый код."
+
+[en]
+summary = "Test code without installing every dependency by stubbing modules and attributes."
+description = "Suppose the code imports a package that isn’t installed on the test machine. Stand in for that package and give it just the attributes the code under test needs."
+
+[es]
+summary = "Sustituye módulos y atributos por dobles de prueba sin instalar todas las dependencias."
+description = "Imagina que el programa importa un paquete que no está instalado en el equipo de pruebas. Sustitúyelo por un objeto que solo tenga los atributos que utiliza el código que estás comprobando."
+
+[zh-Hans]
+summary = "用桩对象替代模块和属性，无需安装全部依赖就能运行测试。"
+description = "如果代码要导入测试机上没有安装的包，可以用桩对象代替它，只提供被测代码实际会访问的属性。"

@@ -1,0 +1,24 @@
+repositories = ["idlesign/webinardump"]
+categories = ["media", "backups"]
+types = ["cli"]
+icon = "video"
+keywords = ["cli", "downloader", "dump", "python3", "video-downloader", "webinar", "webinar-ru", "yandexdisk"]
+
+[links]
+pypi = "https://pypi.org/project/webinardump/"
+
+[ru]
+summary = "Сохраняйте записи вебинаров с webinar.ru и Яндекс Диска в формате MP4."
+description = "Локальную копию занятия можно пересматривать и без подключения к сети. Утилита собирает доступную вам запись в файл MP4 с помощью ffmpeg."
+
+[en]
+summary = "Save a webinar recording from webinar.ru or Yandex Disk as an MP4 file."
+description = "Save a recording you have access to and watch the session later without an internet connection. The tool uses ffmpeg to assemble the video into an MP4 file."
+
+[es]
+summary = "Guarda una grabación de webinar.ru o Yandex Disk como archivo MP4."
+description = "Guarda una grabación a la que tengas acceso para volver a ver la sesión sin conexión. La herramienta usa ffmpeg para montar el vídeo en un archivo MP4."
+
+[zh-Hans]
+summary = "把 webinar.ru 或 Yandex Disk 上的网络研讨会录像保存为 MP4。"
+description = "将有权访问的课程录像保存到本地，以后断网也能回看。工具借助 ffmpeg 将视频合成为 MP4 文件。"

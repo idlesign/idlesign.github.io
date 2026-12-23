@@ -1,0 +1,21 @@
+repositories = ["idlesign/ComfyUI-ModelInspect"]
+categories = ["dev"]
+types = ["plugin"]
+icon = "scan-search"
+keywords = ["comfyui", "comfyui-extension", "machine-learning", "model-viewer", "safetensors"]
+
+[ru]
+summary = "Находите недостающие модели для ComfyUI по имени файла или по ссылке из схемы."
+description = "Расширение показывает, каких файлов нет на компьютере и каким узлам они нужны. Прямо из списка можно искать файл в Google по точному имени или переходить по ссылке, если автор оставил её в подсказках к схеме."
+
+[en]
+summary = "Find missing ComfyUI models by filename or follow direct links in the workflow."
+description = "The extension flags files missing from your computer and shows which nodes need them. Search Google for a filename straight from the list, or follow a direct link if the author included one in a hint node."
+
+[es]
+summary = "Encuentra los modelos que faltan en ComfyUI por nombre de archivo o mediante enlaces del flujo de trabajo."
+description = "La extensión señala qué archivos faltan en tu equipo y qué nodos los necesitan. Desde la lista puedes buscar cada archivo por su nombre en Google o seguir el enlace que haya dejado el autor en un nodo de ayuda."
+
+[zh-Hans]
+summary = "按文件名搜索 ComfyUI 缺少的模型，也可以直接打开工作流中附带的链接。"
+description = "扩展会标出本机缺少的文件，并列出需要这些文件的节点。在列表中就能用 Google 搜索文件名。如果作者在提示节点中留下了直达链接，也可以直接打开。"

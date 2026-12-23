@@ -1,0 +1,25 @@
+repositories = ["idlesign/pysyge"]
+categories = ["data"]
+types = ["lib"]
+icon = "map-pin"
+keywords = ["geo", "geoip", "geolocation", "ip-geolocation", "python", "sypexgeo"]
+
+[links]
+database = "https://sypexgeo.net/"
+pypi = "https://pypi.org/project/pysyge/"
+
+[ru]
+summary = "Определяйте местоположение по IP-адресу в Python с помощью локальной базы Sypex Geo."
+description = "Библиотека определяет местоположение по IP-адресу прямо в Python. Для этого ей нужен файл базы данных с сайта Sypex Geo.\n\nПоиск идёт на вашем компьютере, поэтому отправлять адреса во внешнюю службу не приходится."
+
+[en]
+summary = "Look up an IP address in local Sypex Geo databases from Python."
+description = "Look up an IP address in Python using a database file from the Sypex Geo website.\n\nThe lookup runs on your own computer, so you don’t have to send addresses to an external service."
+
+[es]
+summary = "Geolocaliza direcciones IP en Python con bases de datos locales de Sypex Geo."
+description = "Consulta la ubicación de una dirección IP en Python con un archivo de base de datos del sitio de Sypex Geo.\n\nLa búsqueda se realiza en tu equipo, sin enviar las direcciones a un servicio externo."
+
+[zh-Hans]
+summary = "用 Python 从本地 Sypex Geo 数据库查询 IP 地址的地理位置。"
+description = "从 Sypex Geo 网站获取数据库文件后，就能在 Python 中查询 IP 地址对应的地理位置。\n\n查询在本机完成，无需将 IP 地址发送给外部服务。"

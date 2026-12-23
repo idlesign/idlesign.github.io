@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-sitetree"]
+categories = ["web", "dev"]
+types = ["lib"]
+icon = "network"
+keywords = ["breadcrumbs", "django", "django-app", "menu", "menu-generator", "menu-navigation", "navigation", "python", "sitemap", "sitetree", "tree"]
+
+[links]
+docs = "https://django-sitetree.readthedocs.io/"
+pypi = "https://pypi.org/project/django-sitetree/"
+
+[ru]
+summary = "Стройте меню и хлебные крошки по одному дереву страниц Django."
+description = "Всё дерево видно в панели управления Django. Когда в нём появляется новый раздел, изменения отражаются во всех шаблонах, которые используют это дерево.\n\nИз одной структуры можно вывести главное меню, список страниц раздела и путь от главной страницы до текущей."
+
+[en]
+summary = "Define your site structure once and use it to build menus and breadcrumbs."
+description = "When the site gains a section, add it to the page tree in Django admin. Templates using that tree will pick up the change.\n\nThe same structure can drive the main menu, a section index and the path back to the home page."
+
+[es]
+summary = "Define la estructura del sitio una sola vez para crear menús y rutas de navegación."
+description = "¿Hay una sección nueva? Añádela al árbol de páginas en el panel de Django. Las plantillas que usan ese árbol reflejarán el cambio.\n\nDe la misma estructura salen el menú principal, el índice de una sección y la ruta hasta la portada."
+
+[zh-Hans]
+summary = "只需定义一次网站结构，就能生成菜单和面包屑导航。"
+description = "新增了栏目？在 Django 后台的页面树里加上它，使用这棵树的模板就会随之更新。\n\n同一套结构可以生成主菜单、栏目索引以及从首页到当前页面的导航路径。"

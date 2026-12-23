@@ -1,0 +1,25 @@
+repositories = ["idlesign/django-sitegate"]
+categories = ["web"]
+types = ["lib"]
+icon = "key-round"
+keywords = ["authentication", "authorization", "django", "django-app", "login", "python", "registration", "reusable-app", "signin", "signup"]
+
+[links]
+docs = "https://django-sitegate.readthedocs.io/"
+pypi = "https://pypi.org/project/django-sitegate/"
+
+[ru]
+summary = "Регистрация и вход на сайт Django по имени или почте, а также вход через Google и Яндекс."
+description = "Готовые формы и шаблонные теги избавляют от необходимости заново писать регистрацию и вход для каждого сайта на Django. Можно открыть регистрацию для всех или пускать только по приглашениям.\n\nДля входа подходят имя пользователя и адрес почты. Есть и готовые интеграции с Google, Яндексом, GitHub и другими сервисами."
+
+[en]
+summary = "Offer registration on your Django site and sign-in by username, email, Google or Yandex."
+description = "Ready-made forms and template tags save you from rebuilding sign-up and sign-in for every Django site. Open registration to everyone or require an invitation code.\n\nVisitors can sign in with a username or email address. Built-in integrations also support Google, Yandex, GitHub and other providers."
+
+[es]
+summary = "Ofrece registro en Django e inicio de sesión con nombre de usuario, correo, Google o Yandex."
+description = "Los formularios y las etiquetas de plantilla evitan tener que programar el registro y el inicio de sesión desde cero en cada sitio Django. Puedes abrir el registro a todo el mundo o pedir un código de invitación.\n\nLos visitantes pueden entrar con su nombre de usuario o correo electrónico. También hay integraciones con Google, Yandex, GitHub y otros servicios."
+
+[zh-Hans]
+summary = "为 Django 网站提供注册功能，支持用用户名、邮箱、Google 或 Yandex 账号登录。"
+description = "有了现成的表单和模板标签，就不用为每个 Django 网站从头编写注册和登录流程。既可以开放注册，也可以要求填写邀请码。\n\n访客可以用用户名或邮箱登录，也可以通过内置的 Google、Yandex、GitHub 等服务登录。"

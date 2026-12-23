@@ -1,0 +1,24 @@
+repositories = ["idlesign/pytakeout"]
+categories = ["dev", "test"]
+types = ["lib"]
+icon = "scissors"
+keywords = ["ast", "code-extraction", "extractor", "parsing", "python", "source-extraction"]
+
+[links]
+pypi = "https://pypi.org/project/pytakeout/"
+
+[ru]
+summary = "Извлекайте исходный код функций, методов и классов Python и сохраняйте его в отдельные файлы."
+description = "Когда для теста нужен отдельный файл с кодом, его можно готовить автоматически. pytakeout извлекает исходный текст функции, метода или класса Python и сохраняет его во временный файл.\n\nТак удобно, например, проверять анализатор кода: примеры остаются рядом с тестами, а на вход анализатору каждый раз поступает готовый файл."
+
+[en]
+summary = "Extract the source of a Python function, method or class and save it to a file."
+description = "Automate test setup when a tool expects a source file. pytakeout extracts the source of a Python function, method or class and can write it to a temporary file.\n\nWhen testing a code analyzer, for instance, keep examples alongside your tests and let each test generate the file the analyzer needs."
+
+[es]
+summary = "Extrae el código de una función, un método o una clase de Python y guárdalo en otro archivo."
+description = "Automatiza la preparación de pruebas que requieren un archivo de código. pytakeout extrae el código fuente de una función, un método o una clase de Python y puede guardarlo en un archivo temporal.\n\nAl probar un analizador de código, por ejemplo, puedes mantener los ejemplos junto a las pruebas y generar para cada una el archivo que necesita el analizador."
+
+[zh-Hans]
+summary = "提取 Python 函数、方法或类的源代码，另存为单独的文件。"
+description = "如果测试工具需要读取源文件，可以自动准备测试输入。pytakeout 能提取 Python 函数、方法或类的源代码，并将其写入临时文件。\n\n比如测试代码分析器时，示例就写在测试旁边，每次运行测试时再生成分析器需要的文件。"
